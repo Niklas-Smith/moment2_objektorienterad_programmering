@@ -3,7 +3,7 @@
 export interface ITodo {
 task : string,
 completed : boolean,
-priority : 1|2|3
+priority : number
 
 
 }
