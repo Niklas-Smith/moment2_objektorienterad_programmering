@@ -1,34 +1,42 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
+
+  <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="css/style.css">
-    <script src="js/main.js" defer></script>
-</head>
-<body>
-        <div class="container"> 
-<header>
-    <h1>Objektorienterad </h1>
-     
-<main>
 
-  <form id="add_taske">
+
+    <link rel="stylesheet" href="src/style.css">
+    <title>Document</title>
+  </head>
+
+  <body>
+    <header>
+    <h1>Objektorienterad </h1>
+     </header>
+<main>
+<!--  header med e en h1 logo -->
+  <form id="add_task">
 <label for="task">Uppgift:</label>
 <br>
 <input type="text" id="task" name="task">
 <br>
-<label for="priority">prioritet::</label>
+<label for="priority">Prioritet:</label>
 <br>
 <input type="text" id="priority" name="priority">
 <br>
-<button type="submit">Lägg till task</button>
+<button type="submit">Lägg till uppgift</button>
 </form>
+<!--skapar en form med task och priority -->
 
 
+<section>
+<ul class="ul_tasks">
 
 
+</ul>
+</section>
+<!--section för mina tasks -->
 
 </main>
 
@@ -38,7 +46,8 @@ Niklas Smith <br>
 moment 2 : typescript <br>
 Kurskod: dt208g
 </p>
-</header>
-</div>
-</body>
+<!-- Footer med en p tag -->
+    <script src="src/main.ts" type="module"></script>
+  </body>
+
 </html>

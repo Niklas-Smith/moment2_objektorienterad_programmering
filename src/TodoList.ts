@@ -6,9 +6,9 @@ task : string;
 completed : boolean;
 priority : number;
 // constructor sätter igång värderna från class
-constructor(task: string, completed:boolean, priority:number) {
+constructor(task: string, priority:number) {
 this.task = task;
-this.completed = completed;
+this.completed = false;
 this.priority = priority;
 
 

@@ -1,7 +1,5 @@
 import { TodoList } from "./TodoList";
 import { localstorage } from "./localstorage";
-
-
 export class ToDoListManger {
 
 private toDoLists: TodoList[] = [];
@@ -10,8 +8,8 @@ private toDoLists: TodoList[] = [];
         this.toDoLists = localstorage.loadFromLocalStorage();
     }
 
-  public addTodo(TodoList: TodoList):void {
-this.toDoLists.push[TodoList];
+  public addTodo(toDoList: TodoList):void {
+this.toDoLists.push(toDoList);
 localstorage.saveToLocalStorage(this.toDoLists);
 
 
