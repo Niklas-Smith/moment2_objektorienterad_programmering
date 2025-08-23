@@ -19,24 +19,26 @@
   <form id="add_task">
 <label for="task">Uppgift:</label>
 <br>
-<input type="text" id="task" name="task">
+<input type="text" id="task" name="task" required>
 <br>
 <label for="priority">Prioritet:</label>
 <br>
-<input type="text" id="priority" name="priority">
+<input type="text" id="priority" name="priority" required>
 <br>
 <button type="submit">Lägg till uppgift</button>
 </form>
 <!--skapar en form med task och priority -->
 
-
-<section>
+<p id="wrong_input"></p>
+<section class="task_section">
 <ul class="ul_tasks">
 
 
 </ul>
 </section>
-<!--section för mina tasks -->
+<!--section för mina tasks i en lista-->
+
+
 
 </main>
 

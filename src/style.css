@@ -2,30 +2,31 @@
 margin: 0;
 
 }
-
+/* ge * marigin          */
 body{
 font-family: Arial, Helvetica, sans-serif;
 font-size: 1.1em;
 line-height: 1.6em;
 background-color: rgb(199, 190, 190);
 }
-
+/* ge body font-family,line-height och background-color     */
 .container{
 max-width: 1700px;
 margin: 0 auto;
 
 
 }
-
+/* ge container max-width och margin     */
 
 main{
-background-color: rgb(255, 255, 255);
+background-color: rgb(245, 245, 245);
 min-height: 400px;
 padding-top: 2em;
 box-shadow: 0 0 7px black;
+padding-bottom: 1em;
 
 }
-
+/* ge main background-color, min-height,padding med box-shadow     */
 header{
 
     background-color: #113802;
@@ -33,6 +34,7 @@ padding-top: 2em;
 padding-bottom: 2em;
 }
 
+/* ge main background-color och padding  */
 h1{
 display: flex;
 justify-content: center;
@@ -41,18 +43,20 @@ color: white;
 font-size: 2em;
 
 }
+/* ge h1 display flex, justify-content med color och margin  */
 
 .logo{
 text-decoration: none;
 
 }
-
+/* ta bort text-decration från logo  */
 footer{
 
     background-color: #113802;
 padding: 1.2em;
-}
 
+}
+/* ge footer background-color och padding  */
 
 .p-footer{
 display: flex;
@@ -60,3 +64,106 @@ justify-content: center;
 font-size: 1.5em;
 color: white;
 }
+
+/* ge .p-footer display flex, justify-content med color   */
+
+.task_section{
+
+border: 1px #381802 solid;
+background-color: beige;
+text-align: center;
+width: 60%;
+margin: 0 auto;
+
+}
+
+/* ge .task_section border,bacckground-color med margin och width   */
+
+
+.task_section ul li {
+list-style-type: none;
+
+}
+
+/* ta bort list-style på .task_section ul li  */
+
+form{
+border: 1px #381802 solid;
+background-color: beige;
+width: 60%;
+margin: auto;
+margin-bottom:2em;
+text-align: center;
+padding: 1em;
+box-shadow: 0px.3px.5px rgb(15, 0, 0);
+border-radius: 2em;
+}
+
+
+/*ge form border,background-color,width,box-shadow och text-align med margin och padding */
+
+button[type=submit]  {
+background-color: #113802;
+color: white;
+padding: 0.5em;
+margin: 1em;
+font-size: 0.8em;
+cursor: pointer;
+border-radius: 1em;
+
+}
+/*ge button[type=submit] background-color,color,curser:pointe,padding,margin och border-radius*/
+
+
+input[type=text] {
+width: 50%;
+padding: 0.6em;
+margin-top: 0.4em;
+margin-bottom: 0.8em;
+
+}
+/*give input[type=text] width med margin och padding*/
+
+
+.toggle_button {
+
+background-color: #113802;
+color: white;
+padding: 0.5em;
+margin: 1em;
+font-size: 0.8em;
+cursor: pointer;
+border-radius: 1em;
+
+
+}
+
+/*ge .toggle_button background-color,color,curser:pointe,padding,margin och border-radius*/
+
+.delete_button {
+
+
+background-color: #660505;
+color: white;
+padding: 0.5em;
+margin: 1em;
+font-size: 0.8em;
+cursor: pointer;
+border-radius: 1em;
+
+
+}
+
+
+/*ge .delete_button background-color,color,curser:pointe,padding,margin och border-radius*/
+
+
+#wrong_input {
+
+text-align: center;
+color: #a30505;
+margin-bottom: 2em;
+
+}
+
+/*ge #wrong_input text-align center,color och margin          */
