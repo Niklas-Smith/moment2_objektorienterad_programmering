@@ -1,3 +1,6 @@
+// har använt https://github.com/larslu/contactViteApp  från läraren som inspiration 
+
+
 import { TodoList } from "./TodoList";
 import {ToDoListManger} from "./ToDoListManger";
 // skapar en varibel som innhåller ToDoListManger()
